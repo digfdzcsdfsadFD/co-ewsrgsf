@@ -1,0 +1,19 @@
+
+{
+  "name": "CO-CHEAT",
+  "short_name": "CO-CHEAT",
+  "description": "CO-CHEAT Training Companion",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#080f1b",
+  "theme_color": "#087bff",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
